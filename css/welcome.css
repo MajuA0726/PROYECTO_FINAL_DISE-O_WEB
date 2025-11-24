@@ -1,0 +1,73 @@
+/* Fondo animado estilo PetShop */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #FFE5EC, #B4D4FF);
+  animation: gradientMove 8s ease infinite;
+}
+
+/* Animación del fondo */
+@keyframes gradientMove {
+  0% {
+    background-size: 200% 200%;
+    background-position: left top;
+  }
+  50% {
+    background-size: 200% 200%;
+    background-position: right bottom;
+  }
+  100% {
+    background-size: 200% 200%;
+    background-position: left top;
+  }
+}
+
+/* Contenedor centrado */
+.welcome-container {
+  text-align: center;
+  color: #333;
+  animation: fadeIn 1.4s ease;
+}
+
+/* Fade In */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Logo animado */
+.logo {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #334eac;
+  animation: float 3s infinite ease-in-out;
+}
+
+/* Animación flotante */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.welcome-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 28px;
+  background-color: #86A789;
+  color: white;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  transition: 0.3s ease;
+}
+
+.welcome-btn:hover {
+  transform: scale(1.08);
+  background-color: #6a876d;
+}

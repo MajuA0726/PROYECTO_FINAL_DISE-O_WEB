@@ -1,0 +1,20 @@
+/* productos.css - estilos para el catálogo */
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: #f8fbff; margin:0; padding-bottom:60px; }
+
+.navbar .btn-link { color: #333; text-decoration: none; }
+
+/* product card */
+.product-card { border-radius: 12px; overflow: hidden; transition: transform .18s ease, box-shadow .18s ease; }
+.product-card:hover { transform: translateY(-6px); box-shadow: 0 14px 30px rgba(18, 38, 63, 0.08); }
+.product-img { height: 160px; object-fit: cover; width:100%; display:block; }
+
+/* destacado badge */
+.product-card .destacado { position: absolute; top: 10px; left: 10px; background: #ff6b81; color: #fff; padding: 6px 8px; border-radius: 8px; font-size: 12px; display:none; }
+
+/* responsive columns handled by bootstrap */
+
+/* search + filter spacing on small screens */
+@media (max-width: 576px){
+  .navbar .form-control-sm { width: 120px; }
+  #categories { display: none; } /* simplified on very small screens */
+}

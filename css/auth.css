@@ -1,0 +1,17 @@
+/* auth.css - estilos compartidos para login/register (mobile first) */
+body{ font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: #f7fbff; }
+
+.auth-card{
+  max-width: 420px;
+  background: #fff;
+  border-radius: 12px;
+  margin-top: 24px;
+}
+
+label { font-weight: 600; }
+
+input.form-control:invalid { border-color: #dc3545; box-shadow: none; }
+
+@media (max-width: 420px){
+  .auth-card{ margin: 12px; padding: 18px; }
+}

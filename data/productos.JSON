@@ -1,0 +1,162 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Croquetas Premium para Perros 5kg",
+      "descripcion": "Alimento balanceado de alta calidad para todas las razas.",
+      "precio": 45.90,
+      "categoria": "alimentos",
+      "imagen": "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=600&h=400&fit=crop",
+      "stock": 50,
+      "destacado": true
+    },
+    {
+      "id": 2,
+      "nombre": "Lata de Comida Húmeda para Gatos 400g",
+      "descripcion": "Sabor atún con ingredientes naturales.",
+      "precio": 3.50,
+      "categoria": "alimentos",
+      "imagen": "https://images.unsplash.com/photo-1589652717521-10c0d092dea9?w=600&h=400&fit=crop",
+      "stock": 120,
+      "destacado": false
+    },
+    {
+      "id": 3,
+      "nombre": "Juguete Pelota Interactiva",
+      "descripcion": "Pelota resistente para horas de juego.",
+      "precio": 9.99,
+      "categoria": "juguetes",
+      "imagen": "https://images.unsplash.com/photo-1535930891776-0c2dfb7fda1a?w=600&h=400&fit=crop",
+      "stock": 30,
+      "destacado": true
+    },
+    {
+      "id": 4,
+      "nombre": "Rascador para Gatos con Plataforma",
+      "descripcion": "Rascador con cuerda natural y cama superior.",
+      "precio": 34.00,
+      "categoria": "juguetes",
+      "imagen": "https://images.unsplash.com/photo-1545249390-6bdfa286032f?w=600&h=400&fit=crop",
+      "stock": 15,
+      "destacado": false
+    },
+    {
+      "id": 5,
+      "nombre": "Collar Ajustable para Perros (S-M)",
+      "descripcion": "Collar cómodo y duradero con hebilla segura.",
+      "precio": 8.75,
+      "categoria": "accesorios",
+      "imagen": "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=600&h=400&fit=crop",
+      "stock": 60,
+      "destacado": false
+    },
+    {
+      "id": 6,
+      "nombre": "Cama Ortopédica para Perros Medianos",
+      "descripcion": "Almohadón con memory foam y funda lavable.",
+      "precio": 59.90,
+      "categoria": "accesorios",
+      "imagen": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=600&h=400&fit=crop",
+      "stock": 20,
+      "destacado": true
+    },
+    {
+      "id": 7,
+      "nombre": "Shampoo Suave para Cachorros",
+      "descripcion": "Libre de parabenos, aroma natural de manzanilla.",
+      "precio": 7.20,
+      "categoria": "higiene",
+      "imagen": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=600&h=400&fit=crop",
+      "stock": 80,
+      "destacado": false
+    },
+    {
+      "id": 8,
+      "nombre": "Cepillo Deslanador para Perros",
+      "descripcion": "Ideal para eliminar pelo suelto y evitar nudos.",
+      "precio": 6.50,
+      "categoria": "higiene",
+      "imagen": "https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=600&h=400&fit=crop",
+      "stock": 45,
+      "destacado": false
+    },
+    {
+      "id": 9,
+      "nombre": "Antipulgas Spot-on (3 pipetas)",
+      "descripcion": "Protección mensual contra pulgas y garrapatas.",
+      "precio": 19.99,
+      "categoria": "medicamentos",
+      "imagen": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600&h=400&fit=crop",
+      "stock": 25,
+      "destacado": false
+    },
+    {
+      "id": 10,
+      "nombre": "Vitaminas Masticables para Perros",
+      "descripcion": "Suplemento con Omega y vitaminas esenciales.",
+      "precio": 12.49,
+      "categoria": "medicamentos",
+      "imagen": "https://images.unsplash.com/photo-1623387641168-d9803ddd3f35?w=600&h=400&fit=crop",
+      "stock": 40,
+      "destacado": false
+    },
+    {
+      "id": 11,
+      "nombre": "Arnés Antitirones para Perros",
+      "descripcion": "Diseño ergonómico para paseos sin tirones.",
+      "precio": 17.00,
+      "categoria": "accesorios",
+      "imagen": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&h=400&fit=crop",
+      "stock": 35,
+      "destacado": true
+    },
+    {
+      "id": 12,
+      "nombre": "Snack Dentales para Perros",
+      "descripcion": "Ayuda al cuidado dental y reduce sarro.",
+      "precio": 5.75,
+      "categoria": "alimentos",
+      "imagen": "https://picsum.photos/id/169/600/400",
+      "stock": 100,
+      "destacado": false
+    },
+    {
+      "id": 13,
+      "nombre": "Bol de Acero Inoxidable Antideslizante",
+      "descripcion": "Capacidad 500ml, resistente y fácil de limpiar.",
+      "precio": 4.20,
+      "categoria": "accesorios",
+      "imagen": "https://images.unsplash.com/photo-1591769225440-811ad7d6eab3?w=600&h=400&fit=crop",
+      "stock": 70,
+      "destacado": false
+    },
+    {
+      "id": 14,
+      "nombre": "Juguete de Cuerda para Masticar",
+      "descripcion": "Perfecto para limpieza dental y juego entre perros.",
+      "precio": 6.00,
+      "categoria": "juguetes",
+      "imagen": "https://images.pexels.com/photos/406014/pexels-photo-406014.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "stock": 55,
+      "destacado": false
+    },
+    {
+      "id": 15,
+      "nombre": "Toallitas Húmedas para Mascotas (Pack 50)",
+      "descripcion": "Limpieza rápida, sin alcohol, aptas para piel sensible.",
+      "precio": 3.99,
+      "categoria": "higiene",
+      "imagen": "https://images.unsplash.com/photo-1560743173-567a3b5658b1?w=600&h=400&fit=crop",
+      "stock": 90,
+      "destacado": false
+    }
+  ],
+
+  "categorias": [
+    { "id": "alimentos", "nombre": "Alimentos" },
+    { "id": "juguetes", "nombre": "Juguetes" },
+    { "id": "accesorios", "nombre": "Accesorios" },
+    { "id": "higiene", "nombre": "Higiene" },
+    { "id": "medicamentos", "nombre": "Medicamentos" }
+  ]
+}
